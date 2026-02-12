@@ -47,7 +47,7 @@ function getHint(guess, secretNumber) {
   const difference = Math.abs(guess - secretNumber);
 
   if (difference <= 5) return "Very hot";
-  if (difference <= 15) return "Hot";
+  if (difference <= 15) return "Hot"
   if (difference <= 30) return "Warm";
   return "Cold";
 }
